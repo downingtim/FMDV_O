@@ -1,0 +1,108 @@
+[14:34:14] This is prokka 1.14.6
+[14:34:14] Written by Torsten Seemann <torsten.seemann@gmail.com>
+[14:34:14] Homepage is https://github.com/tseemann/prokka
+[14:34:14] Local time is Wed Nov 12 14:34:14 2025
+[14:34:14] You are downing
+[14:34:14] Operating system is linux
+[14:34:14] You have BioPerl 1.7.8
+[14:34:14] System has 64 cores.
+[14:34:14] Will use maximum of 8 cores.
+[14:34:14] Annotating as >>> Viruses <<<
+[14:34:14] Generating locus_tag from 'O_SEA_Mya_98_TAI_21_2016.fasta' contents.
+[14:34:14] Setting --locustag JCLJBHBG from MD5 3c53b1b0ac6833ea29087de49486d37b
+[14:34:14] Re-using existing --outdir O_SEA_Mya_98_TAI_21_2016_PROKKA
+[14:34:14] Using filename prefix: O_SEA_Mya_98_TAI_21_2016.XXX
+[14:34:14] Setting HMMER_NCPU=1
+[14:34:14] Writing log to: O_SEA_Mya_98_TAI_21_2016_PROKKA/O_SEA_Mya_98_TAI_21_2016.log
+[14:34:14] Command: /mnt/lustre/RDS-live/downing/miniconda3/bin/prokka --kingdom Viruses --usegenus --gffver 3 --usegenus --outdir O_SEA_Mya_98_TAI_21_2016_PROKKA --genus Capripoxiviruses --prefix O_SEA_Mya_98_TAI_21_2016 O_SEA_Mya_98_TAI_21_2016.fasta --force
+[14:34:14] Appending to PATH: /mnt/lustre/RDS-live/downing/miniconda3/bin
+[14:34:14] Looking for 'aragorn' - found /usr/bin/aragorn
+[14:34:14] Determined aragorn version is 001002 from 'ARAGORN v1.2.38 Dean Laslett'
+[14:34:14] Looking for 'barrnap' - found /mnt/lustre/RDS-live/downing/miniconda3/bin/barrnap
+[14:34:14] Determined barrnap version is 000009 from 'barrnap 0.9'
+[14:34:14] Looking for 'blastp' - found /usr/bin/blastp
+[14:34:14] Determined blastp version is 002009 from 'blastp: 2.9.0+'
+[14:34:14] Looking for 'cmpress' - found /usr/bin/cmpress
+[14:34:14] Determined cmpress version is 001001 from '# INFERNAL 1.1.3 (Nov 2019)'
+[14:34:14] Looking for 'cmscan' - found /usr/bin/cmscan
+[14:34:14] Determined cmscan version is 001001 from '# INFERNAL 1.1.3 (Nov 2019)'
+[14:34:14] Looking for 'egrep' - found /usr/bin/egrep
+[14:34:14] Looking for 'find' - found /usr/bin/find
+[14:34:14] Looking for 'grep' - found /usr/bin/grep
+[14:34:14] Looking for 'hmmpress' - found /usr/bin/hmmpress
+[14:34:14] Determined hmmpress version is 003003 from '# HMMER 3.3 (Nov 2019); http://hmmer.org/'
+[14:34:14] Looking for 'hmmscan' - found /usr/bin/hmmscan
+[14:34:14] Determined hmmscan version is 003003 from '# HMMER 3.3 (Nov 2019); http://hmmer.org/'
+[14:34:14] Looking for 'java' - found /usr/bin/java
+[14:34:14] Looking for 'makeblastdb' - found /usr/bin/makeblastdb
+[14:34:14] Determined makeblastdb version is 002009 from 'makeblastdb: 2.9.0+'
+[14:34:14] Looking for 'minced' - found /mnt/lustre/RDS-live/downing/miniconda3/bin/minced
+[14:34:14] Determined minced version is 004002 from 'minced 0.4.2'
+[14:34:14] Looking for 'parallel' - found /usr/bin/parallel
+[14:34:14] Determined parallel version is 20161222 from 'GNU parallel 20161222'
+[14:34:14] Looking for 'prodigal' - found /usr/bin/prodigal
+[14:34:14] Determined prodigal version is 002006 from 'Prodigal V2.6.3: February, 2016'
+[14:34:14] Looking for 'prokka-genbank_to_fasta_db' - found /mnt/lustre/RDS-live/downing/miniconda3/bin/prokka-genbank_to_fasta_db
+[14:34:14] Looking for 'sed' - found /cm/shared/apps/mambaforge/envs/R.4.2.2/bin/sed
+[14:34:14] Looking for 'tbl2asn' - found /usr/bin/tbl2asn
+[14:34:14] Determined tbl2asn version is 025003 from 'tbl2asn 25.3   arguments:'
+[14:34:14] Using genetic code table 1.
+[14:34:14] Loading and checking input file: O_SEA_Mya_98_TAI_21_2016.fasta
+[14:34:14] Wrote 1 contigs totalling 6996 bp.
+[14:34:14] Predicting tRNAs and tmRNAs
+[14:34:14] Running: aragorn -l -gc1  -w O_SEA_Mya_98_TAI_21_2016_PROKKA\/O_SEA_Mya_98_TAI_21_2016\.fna
+[14:34:14] Found 0 tRNAs
+[14:34:14] Disabling rRNA search: --kingdom=Viruses or --norrna=0
+[14:34:14] Skipping ncRNA search, enable with --rfam if desired.
+[14:34:14] Total of 0 tRNA + rRNA features
+[14:34:14] Searching for CRISPR repeats
+[14:34:14] Found 0 CRISPRs
+[14:34:14] Predicting coding sequences
+[14:34:14] Contigs total 6996 bp, so using meta mode
+[14:34:14] Running: prodigal -i O_SEA_Mya_98_TAI_21_2016_PROKKA\/O_SEA_Mya_98_TAI_21_2016\.fna -c -m -g 1 -p meta -f sco -q
+[14:34:14] Found 11 CDS
+[14:34:14] Connecting features back to sequences
+[14:34:15] Skipping genus-specific proteins as can't see /mnt/lustre/RDS-live/downing/miniconda3/db/Capripoxiviruses
+[14:34:15] Annotating CDS, please be patient.
+[14:34:15] Will use 8 CPUs for similarity searching.
+[14:34:15] There are still 11 unannotated CDS left (started with 11)
+[14:34:15] Will use blast to search against /mnt/lustre/RDS-live/downing/miniconda3/db/kingdom/Viruses/sprot with 8 CPUs
+[14:34:15] Running: cat O_SEA_Mya_98_TAI_21_2016_PROKKA\/O_SEA_Mya_98_TAI_21_2016\.sprot\.tmp\.2620724\.faa | parallel --gnu --plain -j 8 --block 112 --recstart '>' --pipe blastp -query - -db /mnt/lustre/RDS-live/downing/miniconda3/db/kingdom/Viruses/sprot -evalue 1e-09 -qcov_hsp_perc 80 -num_threads 1 -num_descriptions 1 -num_alignments 1 -seg no > O_SEA_Mya_98_TAI_21_2016_PROKKA\/O_SEA_Mya_98_TAI_21_2016\.sprot\.tmp\.2620724\.blast 2> /dev/null
+[14:34:15] Deleting unwanted file: O_SEA_Mya_98_TAI_21_2016_PROKKA/O_SEA_Mya_98_TAI_21_2016.sprot.tmp.2620724.faa
+[14:34:15] Deleting unwanted file: O_SEA_Mya_98_TAI_21_2016_PROKKA/O_SEA_Mya_98_TAI_21_2016.sprot.tmp.2620724.blast
+[14:34:15] Labelling remaining 11 proteins as 'hypothetical protein'
+[14:34:15] Found 0 unique /gene codes.
+[14:34:15] Fixed 0 colliding /gene names.
+[14:34:15] Adding /locus_tag identifiers
+[14:34:15] Assigned 11 locus_tags to CDS and RNA features.
+[14:34:15] Writing outputs to O_SEA_Mya_98_TAI_21_2016_PROKKA/
+[14:34:15] Generating annotation statistics file
+[14:34:15] Generating Genbank and Sequin files
+[14:34:15] Running: tbl2asn -V b -a r10k -l paired-ends -M n -N 1 -y 'Annotated using prokka 1.14.6 from https://github.com/tseemann/prokka' -Z O_SEA_Mya_98_TAI_21_2016_PROKKA\/O_SEA_Mya_98_TAI_21_2016\.err -i O_SEA_Mya_98_TAI_21_2016_PROKKA\/O_SEA_Mya_98_TAI_21_2016\.fsa 2> /dev/null
+[14:34:15] Deleting unwanted file: O_SEA_Mya_98_TAI_21_2016_PROKKA/errorsummary.val
+[14:34:15] Deleting unwanted file: O_SEA_Mya_98_TAI_21_2016_PROKKA/O_SEA_Mya_98_TAI_21_2016.dr
+[14:34:15] Deleting unwanted file: O_SEA_Mya_98_TAI_21_2016_PROKKA/O_SEA_Mya_98_TAI_21_2016.fixedproducts
+[14:34:15] Deleting unwanted file: O_SEA_Mya_98_TAI_21_2016_PROKKA/O_SEA_Mya_98_TAI_21_2016.ecn
+[14:34:15] Deleting unwanted file: O_SEA_Mya_98_TAI_21_2016_PROKKA/O_SEA_Mya_98_TAI_21_2016.val
+[14:34:15] Repairing broken .GBK output that tbl2asn produces...
+[14:34:15] Running: sed 's/COORDINATES: profile/COORDINATES:profile/' < O_SEA_Mya_98_TAI_21_2016_PROKKA\/O_SEA_Mya_98_TAI_21_2016\.gbf > O_SEA_Mya_98_TAI_21_2016_PROKKA\/O_SEA_Mya_98_TAI_21_2016\.gbk
+[14:34:15] Deleting unwanted file: O_SEA_Mya_98_TAI_21_2016_PROKKA/O_SEA_Mya_98_TAI_21_2016.gbf
+[14:34:15] Output files:
+[14:34:15] O_SEA_Mya_98_TAI_21_2016_PROKKA/O_SEA_Mya_98_TAI_21_2016.tbl
+[14:34:15] O_SEA_Mya_98_TAI_21_2016_PROKKA/O_SEA_Mya_98_TAI_21_2016.gff
+[14:34:15] O_SEA_Mya_98_TAI_21_2016_PROKKA/O_SEA_Mya_98_TAI_21_2016.log
+[14:34:15] O_SEA_Mya_98_TAI_21_2016_PROKKA/O_SEA_Mya_98_TAI_21_2016.err
+[14:34:15] O_SEA_Mya_98_TAI_21_2016_PROKKA/O_SEA_Mya_98_TAI_21_2016.sqn
+[14:34:15] O_SEA_Mya_98_TAI_21_2016_PROKKA/O_SEA_Mya_98_TAI_21_2016.tsv
+[14:34:15] O_SEA_Mya_98_TAI_21_2016_PROKKA/O_SEA_Mya_98_TAI_21_2016.fna
+[14:34:15] O_SEA_Mya_98_TAI_21_2016_PROKKA/O_SEA_Mya_98_TAI_21_2016.ffn
+[14:34:15] O_SEA_Mya_98_TAI_21_2016_PROKKA/O_SEA_Mya_98_TAI_21_2016.txt
+[14:34:15] O_SEA_Mya_98_TAI_21_2016_PROKKA/O_SEA_Mya_98_TAI_21_2016.fsa
+[14:34:15] O_SEA_Mya_98_TAI_21_2016_PROKKA/O_SEA_Mya_98_TAI_21_2016.faa
+[14:34:15] O_SEA_Mya_98_TAI_21_2016_PROKKA/O_SEA_Mya_98_TAI_21_2016.gbk
+[14:34:15] Annotation finished successfully.
+[14:34:15] Walltime used: 0.02 minutes
+[14:34:15] If you use this result please cite the Prokka paper:
+[14:34:15] Seemann T (2014) Prokka: rapid prokaryotic genome annotation. Bioinformatics. 30(14):2068-9.
+[14:34:15] Type 'prokka --citation' for more details.
+[14:34:15] Share and enjoy!

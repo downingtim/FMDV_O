@@ -1,0 +1,16 @@
+##gff-version 3
+##sequence-region O_SEA_Mya_98_TAI_21_2016 1 6996
+O_SEA_Mya_98_TAI_21_2016	transferred_from_AY593768	CDS	1	584	.	+	0	ID=Lpro;Name=Lpro;gene=Lpro;product=Leader protease;blast_pident=77.52;coverage=100.0
+O_SEA_Mya_98_TAI_21_2016	transferred_from_AY593768	CDS	585	809	.	+	0	ID=VP4;Name=VP4;gene=VP4;product=Capsid protein VP4 (1A);blast_pident=77.52;coverage=100.0
+O_SEA_Mya_98_TAI_21_2016	transferred_from_AY593768	CDS	810	1458	.	+	0	ID=VP2;Name=VP2;gene=VP2;product=Capsid protein VP2 (1B);blast_pident=77.52;coverage=100.0
+O_SEA_Mya_98_TAI_21_2016	transferred_from_AY593768	CDS	1459	2174	.	+	0	ID=VP3;Name=VP3;gene=VP3;product=Capsid protein VP3 (1C);blast_pident=77.52;coverage=100.0
+O_SEA_Mya_98_TAI_21_2016	transferred_from_AY593768	CDS	2175	2572	.	+	0	ID=VP1;Name=VP1;gene=VP1;product=Capsid protein VP1 (1D);blast_pident=77.52;coverage=62.6
+O_SEA_Mya_98_TAI_21_2016	transferred_from_AY593768	CDS	2808	2975	.	+	0	ID=2A;Name=2A;gene=2A;product=Non-structural protein 2A;blast_pident=90.99;coverage=100.0
+O_SEA_Mya_98_TAI_21_2016	transferred_from_AY593768	CDS	2976	3320	.	+	0	ID=2B;Name=2B;gene=2B;product=Non-structural protein 2B;blast_pident=90.99;coverage=100.0
+O_SEA_Mya_98_TAI_21_2016	transferred_from_AY593768	CDS	3321	4364	.	+	0	ID=2C;Name=2C;gene=2C;product=Non-structural protein 2C;blast_pident=90.99;coverage=100.0
+O_SEA_Mya_98_TAI_21_2016	transferred_from_AY593768	CDS	4365	4517	.	+	0	ID=3A;Name=3A;gene=3A;product=Non-structural protein 3A;blast_pident=90.99;coverage=100.0
+O_SEA_Mya_98_TAI_21_2016	transferred_from_AY593768	CDS	4518	4586	.	+	0	ID=3B1;Name=3B1;gene=3B1;product=Viral protein genome-linked 3B1 (VPg);blast_pident=90.99;coverage=100.0
+O_SEA_Mya_98_TAI_21_2016	transferred_from_AY593768	CDS	4587	4655	.	+	0	ID=3B2;Name=3B2;gene=3B2;product=Viral protein genome-linked 3B2 (VPg);blast_pident=90.99;coverage=100.0
+O_SEA_Mya_98_TAI_21_2016	transferred_from_AY593768	CDS	4656	4724	.	+	0	ID=3B3;Name=3B3;gene=3B3;product=Viral protein genome-linked 3B3 (VPg);blast_pident=90.99;coverage=100.0
+O_SEA_Mya_98_TAI_21_2016	transferred_from_AY593768	CDS	4725	5333	.	+	0	ID=3C;Name=3C;gene=3C;product=Non-structural protease 3C;blast_pident=90.99;coverage=100.0
+O_SEA_Mya_98_TAI_21_2016	transferred_from_AY593768	CDS	5334	6996	.	+	0	ID=3D;Name=3D;gene=3D;product=RNA-dependent RNA polymerase 3D;blast_pident=90.99;coverage=99.8

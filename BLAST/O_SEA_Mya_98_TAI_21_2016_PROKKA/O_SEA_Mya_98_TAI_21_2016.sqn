@@ -1,0 +1,893 @@
+Seq-entry ::= set {
+  class genbank ,
+  seq-set {
+    set {
+      class nuc-prot ,
+      descr {
+        source {
+          org {
+            taxname "Capripoxiviruses species" ,
+            orgname {
+              mod {
+                {
+                  subtype strain ,
+                  subname "strain" } } ,
+              gcode 1 } } } ,
+        comment "Annotated using prokka 1.14.6 from
+ https://github.com/tseemann/prokka" ,
+        user {
+          type
+            str "NcbiCleanup" ,
+          data {
+            {
+              label
+                str "method" ,
+              data
+                str "SeriousSeqEntryCleanup" } ,
+            {
+              label
+                str "version" ,
+              data
+                int 8 } ,
+            {
+              label
+                str "month" ,
+              data
+                int 11 } ,
+            {
+              label
+                str "day" ,
+              data
+                int 12 } ,
+            {
+              label
+                str "year" ,
+              data
+                int 2025 } } } ,
+        create-date
+          std {
+            year 2025 ,
+            month 11 ,
+            day 12 } } ,
+      seq-set {
+        seq {
+          id {
+            local
+              str "O_SEA_Mya_98_TAI_21_2016" } ,
+          descr {
+            molinfo {
+              biomol genomic } } ,
+          inst {
+            repr raw ,
+            mol dna ,
+            length 6996 ,
+            seq-data
+              iupacna "ATGAATACAACTGATTGTTTTATCGCTTTGTTGCACGCCATCAGAGAGATAAAAG
+CACGACTGTTTTCAAGGACACAGGAAGAAATGGAATTCACACTCTACAACGGTGAGAAGAAGACTTTCTACTCCAGGC
+CCAACAACCACGACAACTGTTGGCTGAACGCCATCTTACAGCTGTTCAGGTACGTCGATGAACCTTTCTTCGACTGGG
+TGTATGAATCGCCCGAGAACCTCACCCTTGAGGCGATCGAGCAACTGGAGGATATTACTGGACTTGAGCTGCACGAGG
+GTGGCCCACCCGCCCTCGTTGTTTGGAACATCAAACACTTGCTCCACACCGGAATCGGCACTGCCTCGCGACCCAGCG
+AGGTGTGCATGGTGGACGGTACGGACATGTGCCTTGCTGACTTCCACGCTGGCATCTTCCTGAAAGGACAGGAACACG
+CCGTGTTTGCCTGTGTCACCTCCAACGGGTGGTACGCGATCGACGACGAAGAATTCTACCCCTGGACGCCAGATCCAT
+CTGACGTGCTGGTCTTTGTCCCGTACGATCAAGAACCACTCAACGGGGAATGGAAAGCAAAGGTTCAGAGACGGCTTA
+AGGGAGCCGGACAATCCAGTCCGGCCACTGGGTCACAGAACCAGTCAGGCAACACTGGGAGCATCATTAACAATTACT
+ACATGCAGCAGTACCAGAACTCCATGGACACCCAACTTGGTGACAACGCCATCAGCGGAGGCTCCAACGAGGGATCCA
+CGGACACAACTTCCACCCACACAACCAACACTCAGAACAATGACTGGTTTTCAAAGTTGGCCAGCTCTGCCTTCAGCG
+GTCTTTTCGGCGCCCTTCTCGCCGATAAGAAAACCGAGGAGACCACTCTTCTCGAGGACCGCATCCTCACCACCCGAA
+ACGGACACACCACCTCGACGACCCAGTCGAGCGTCGGTGTAACATACGGGTACGCAACAGCTGAGGATTTTGTGAGCG
+GGCCAAACACCTCTGGTCTTGAGACCAGAGTTGTCCAGGCGGAACGGTTCTTCAAAACCCACCTGTTCGACTGGGTCA
+CCACTGATCCGTTCGGACGGTGCCACTTGTTGGAGCTCCCGACTGACCACAAAGGTGTCTACGGCGGCCTGATCGACT
+CATACGCTTACATGAGAAACGGTTGGGACGTTGAAGTCACCGCTGTGGGGAATCAGTTCAACGGAGGCTGCTTACTTG
+TGGCCATGGTACCTGAGCTTTGCTCCATCGGGCAGAGAGAGCTGTTCCAGCTCACACTCTTCCCCCACCAGTTCATCA
+ACCCCCGGACGAACATGACAGCCCACATCAAGGTGCCCTTTGTTGGCGTCAACCGCTACGATCAGTACAAGGTACACA
+AGCCGTGGACCCTTGTGGTCATGGTCGTAGCCCCACTGACTGTCAATACCGAGGGCGCCCCGCAGATCAAGGTGTATG
+CCAACATCGCGCCCACCAACGTGCACGTCGCGGGTGAGTTCCCTTCCAAAGAGGGGATTTTCCCTGTGGCCTGTAGCG
+ATGGTTACGGCGGCTTGGTGACAACTGACCCAAAGACGGCTGACCCCGTTTATGGCAAAGTGTTCAACCCCCCCCGCA
+ACATGTTGCCGGGGCGGTTCACCAACCTCCTGGATGTGGCCGAGGCTTGTCCTACGTTTCTGCACTTTGAAGGTGGCG
+TGCCATACGTGACCACAAGGACGGATTCGGACAGGATACTCATACAATTTGATCTGTCTCTGGCAGCAAAGCACATGT
+CAAACACCTTCCTTGCAGGTCTTGCCCAGTACTACACGCAGTACAGCGGAACCATCAACCTGCATTTCATGTTCACAG
+GTCCCACTGACGCGAAAGCGCGTTACATGATTGCATATGCCCCCCCCGGCATGGAGCCGCCCAAAACACCTGAGGCTG
+CTGCTCATTGCATTCATGCAGAGTGGGACACGGGTTTGAACTCAAAGTTCACTTTTTCCATCCCCTACCTTTCGGCGG
+CTGATTACGCGTACACCGCGTCTGATGTCGCTGAGACCACAAATGTACAGGGGTGGGTCTGTTTGTTTCAAATAACAC
+ACGGGAAAGCTGATGGTGACGCTCTTGTTGTGCTGGCCAGTGCCGGCAAAGACTTTGAGTTGCGCCTGCCTGTGGACG
+CTCGTCAACAGACCACGTCGACAGGCGAGTCGGCTGATCCCGTGACTGCCACCGTTGAGAACTACGGTGGTGAGACAC
+AGGTTCAGAGACGCCACCACACAGACGTCTCATTCATACTGGACAGATTTGTGAAAGTCACACCACAAAACTCAATAA
+ATGTGTTGGACCTGATGCAGACCCCCTCCCACTCCCTGGTGGGGGCCCTCCTCCGCACTGCCACCTACTACTTCGCCG
+ATTTAGAGGTGGCGGTGAAACACGAGGGGGACCTTACCTGGGTGCCAAATGGAGCACCTGAAGCAGCTCTGAGTAACA
+CCACCAACCCAACGGCGTACCACAAAGCGCCGCTTACCCGGCTTGCATTGCCTTACACGGCGCCACACCGTGTTATGG
+CCACCGTTTACAACGGGAACTGCAAATACGCCGAAGGCTCACTGACTAACGTGAGAGGTGATCTCCAGGTGCTGGCTC
+AGAAGGCGGCGCGGCCGCTACCTACTTCTTTCAACTACGGTGCCATTAAAGCCACCCGGGTGACAGAACTGCTGTACC
+GTATGAAGAGGGCCGAGACGTACTGTCCCCGGCCCCTCTTAGCTGTCCACCCGAGTGAGGCTAGACACAAACAGAAAA
+TAGTGGCACCTGTAAAGCAGTCCTTGAACTTTGATCTGCTCAAGTTGGCAGGGGACGTGGAGTCCAACCCTGGGCCCT
+TCTTCTTCTCCGACGTCAGGTCAAACTTCACCAAACTGGTGGAAACCATCAACCAGATGCAAGAGGACATGTCAACAA
+AGCACGGACCCGACTTTAACCGGTTGGTGTCTGCGTTTGAGGAATTGGCCACTGGAGTGAAAGCCATCAGGACCGGCC
+TCGACGAGGCCAAACCCTGGTACAAGCTCATCAAGCTCCTGAGCCGCTTGTCATGCATGGCCGCTGTAGCAGCACGGT
+CCAAGGACCCAGTCCTTGTGGCCATCATGCTGGCTGACACCGGTCTTGAGATTCTGGACAGCACATTCGTCGTGAAGA
+AAATCTCCGACTCCCTCTCCAGTCTCTTCCACGTGCCGGCCCCCGTCTTCAGTTTCGGAGCCCCGATTCTGCTAGCCG
+GGTTGGTCAAGGCCGCCTCGAGCTTCTTCCGGTCTACACCCGAGGATCTCGAGAGAGCAGAGAAACAGCTCAAAGCAC
+GTGACATCAATGACATCTTCGCCATTCTCAAGAACGGCGAGTGGCTGGTCAAGCTGATCCTAGCTATCCGCGACTGGA
+TTAAAGCATGGATCGCCTCAGAAGAAAAGTTTGTTACCATGACAGACTTGGTGCCTGGCATCCTTGAGAAGCAGCGGG
+ACCTCAACGACCCGTCCAAGTACAAGGAAGCCAAGGAATGGCTCGACAACGCGCGCCAAGCGTGTTTGAAGAGCGGGA
+ACGTTCACATTGCCAACCTGTGCAAAGTGGTCGCCCCAGCGCCGAGCAAGTCAAGACCCGAACCCGTGGTCGTTTGCC
+TCCGCGGCAAATCCGGTCAGGGTAAGAGTTTCCTTGCAAACGTGCTGGCACAAGCCATCTCTACCCACTTCACCGGCA
+GAACTGACTCGGTTTGGTACTGCCCGCCAGACCCCGACCACTTCGACGGTTACAACCAGCAGACCGTTGTTGTGATGG
+ACGATTTGGGCCAGAATCCCGATGGCAAGGACTTCAAGTACTTCGCCCAAATGGTCTCGACCACGGGATTCATCCCGC
+CCATGGCTTCACTCGAGGACAAAGGTAAGCCTTTCAACAGCAAAGTCATCATTGCCACCACCAACCTCTACTCGGGTT
+TCACCCCGAGAACCATGGTGTGCCCTGACGCGCTGAACCGAAGGTTCCACTTTGACATTGACGTGAGTGCCAAGGACG
+GGTACAAAATTAACAACAAATTGGACATAATCAAAGCTCTTGAGGACACCCACACCAACCCAGTGGCAATGTTCCAAT
+ACGACTGTGCCCTTCTCAACGGCATGGCCGTAGAAATGAAGAGAATGCAACAAGATGTGTTCAAGCCCCAGCCGCCTT
+TGCAGAATGTGTACCAACTTGTGCAAGAGGTGATTGATCGGGTTGAGCTCCACGAGAAAGTGTCGAACCACCCGATTT
+TCAAACAGATCTCAATTCCTTCCCAAAAGTCAGTGTTGTACTTCCTCATTGAGAAAGGCCAACACGAAGCAGCAATTG
+AATTCTTTGAGGGGATGGTCCATGACTCCATCAAGGAAGAACTTCGACCCCTCATTCAACAGACATCATTTGTTAAGC
+GCGCTTTTAAGCGCCTGAAGGAAAACTTTGAGATTGTTGCCCTGTGTTTGACTCTTCTGGCAAACATAGTGATCATGA
+TCCGCGAGACTCGCAAGAGACAGCAGATGGTGGATGACGCAGTGAATGAGTACATTGAGAAAGCAAACGTCACCACAG
+ATGACAAGACTCTCGACGAGGCGGAAAAGAACCCTCTGGAGACTAGCGGTGCCAGCACTGTTGGTTTCAGAGAGAGAA
+CTCTCCCGGGACACAAGGCGAGCGATGAAGTGAACCCCGAGCCCGCCTGCCCCGAGGGTGAACAACCACAAGCTGAAG
+GACCCTACGCCGGACCACTCGAGCGCCAGAGACCTCTGAAAGTGAGAGCCAAGCTGCCACAGCAGGAGGGGCCTTACG
+CCGGTCCGATGGAGAGGCAGAAACCACTGAAAGTGAAAGCAAAAGCCCCGGTCGTGAAGGAAGGACCTTACGAGGGAC
+CGGTGAAGAAGCCTGCCGCTTTGAAAGTGAAAGCAAAGAACTTGATTGTCACTGAGAGTGGTGCCCCCCCGACCGACT
+TGCAGAAGATGGTTATGGGTAACACCAAGCCCGTTGAGCTCATACTCGACGGGAAGACAGTAGCCATCTGCTGTGCTA
+CTGGAGTGTTTGGCACTGCCTACCTCGTGCCTCGTCACCTTTTCGCTGAGAAGTATGACAAGATCATGCTGGACGGTA
+GAGCCATGACAGACAGTGACTACAGAGTGTTTGAGTTTGAGATTAAAGTAAAAGGACAGGACATGCTCTCGGACGCTG
+CGCTCATGGTGCTGCACCGTGGGAACCGCGTGAGAGACATCACGAAACACTTTCGTGACACAGCAAGAATGAAGAAAG
+GCACCCCCGTCGTTGGTGTGATTAACAACGCTGACGTCGGGAGACTGATTTTCTCTGGTGAGGCCCTTACATACAAAG
+ACATTGTAGTGTGCATGGATGGAGACACCATGCCGGGCCTGTTTGCCTACAGAGCCGCCACCAAGGCTGGCTACTGCG
+GGGGAGCCGTCCTTGCTAAGGATGGAGCCGACACATTCATCGTTGGCACTCACTCTGCAGGTGGCAATGGAGTTGGGT
+ACTGCTCATGCGTATCCAGATCCATGCTCCAGAAAATGAAGGCACACATCGACCCTGAACCACACCACGAGGGGTTGA
+TTGTTGACACCAGAGATGTGGAAGAGCGCGTGCACGTCATGCGCAAAACCAAGCTTGCACCTACCGTGGCACACGGCG
+TGTTCAACCCTGAGTACGGCCCCGCTGCCTTGTCTAACAAGGACCCGCGGCTGAATGAAGGAGTTGTCCTCGATGAGG
+TCATCTTCTCCAAACACAAGGGGGACACAAAGATGTCACCGGAAGACAAAGCGCTGTTCCGCCGCTGTGCTGCCGACT
+ACGCGTCGCGCCTTCACAGTGTGCTGGGTACAGCAAATGCCCCATTGAGCATCTACGAGGCCATCAAGGGCGTTGACG
+GACTCGACGCCATGGAACCAGACACCGCGCCTGGTCTCCCCTGGGCACTCCAGGGGAAACGCCGTGGCGCGCTGATTG
+ACTTCGAGAACGGCACTGTCGGACCCGAAGTCCAGGCTGCCTTGGAGCTCATGGAGAAAAGAGAATACAAGTTTACCT
+GTCAGACCTTCCTGAAGGACGAGATTCGTCCGATGGAGAAAGTACGTGCCGGCAAGACGCGCATCGTCGATGTCTTGC
+CTGTTGAACACATTCTTTACACTAGGATGATGATTGGCAGATTTTGTGCTCAAATGCACTCAAACAACGGACCGCAAA
+TTGGATCAGCGGTCGGTTGCAATCCTGATGTTGATTGGCAAAGATTTGGCACACACTTCGCCCAATACAGAAACGTGT
+GGGATGTGGACTATTCGGCCTTTGATGCTAACCACTGTAGTGACGCAATGAACATCATGTTTGAGGAGGTGTTTCGCA
+CAGACTTTGGTTTCCACCCGAATGCTGAGTGGATTCTGAAGACCCTCGTGAACACGGAACACGCCTATGAGAACAAAC
+GCATTACAGTTGAAGGCGGAATGCCATCTGGCTGTTCCGCAACTAGCATCATCAACACAATTTTGAACAACATCTACG
+TGCTCTATGCGCTGCGTAGGCACTATGAGGGAGTTGAGCTGGACACCTACACCATGATCTCCTACGGAGACGACATCG
+TGGTTGCTAGTGATTACGACTTGGACTTTGAGGCTCTTAAGCCCCACTTTAAATCTCTTGGCCAAACCATCACTCCAG
+CTGACAAAAGCGACAAAGGTTTTGTTCTTGGTCACTCCATTACCAATGTCACTTTCCTCAAAAGACACTTCCACATGG
+ATTATGGAACTGGGTTTTACAAACCTGTGATGGCCTCGAAGACCCTCGAGGCTATCCTCTCCTTTGCACGCCGTGGGA
+CCATACAGGAGAAGTTGATCTCCGTGGCAGGACTCGCCGTCCACTCTGGACCTGACGAGTACCGGCGTCTCTTCGAGC
+CTTTCCAGGGCCTCTTTGAGATTCCAAGCTACAGATCACTTTACCTGCGTTGGGTGAACGCCGTGTGCGGTGACGCA" } } ,
+        seq {
+          id {
+            local
+              str "O_SEA_Mya_98_TAI_21_2016_1" } ,
+          descr {
+            title "hypothetical protein JCLJBHBG_00001 [Capripoxiviruses
+ species]" ,
+            molinfo {
+              biomol peptide ,
+              tech concept-trans } } ,
+          inst {
+            repr raw ,
+            mol aa ,
+            length 148 ,
+            seq-data
+              ncbieaa "MSGSLKPSLNLCFPFPVEWFLIVRDKDQHVRWIWRPGVEFFVVDRVPPVGGDTGK
+HGVFLSFQEDASVEVSKAHVRTVHHAHLAGSRGSADSGVEQVFDVPNNEGGWATLVQLKSSNILQLLDRLKGEVLGRF
+IHPVEERFIDVPEQL" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 12 ,
+                    data
+                      prot {
+                        name {
+                          "hypothetical protein" } } ,
+                    location
+                      int {
+                        from 0 ,
+                        to 147 ,
+                        id
+                          local
+                            str "O_SEA_Mya_98_TAI_21_2016_1" } } } } } } ,
+        seq {
+          id {
+            local
+              str "O_SEA_Mya_98_TAI_21_2016_2" } ,
+          descr {
+            title "hypothetical protein JCLJBHBG_00002 [Capripoxiviruses
+ species]" ,
+            molinfo {
+              biomol peptide ,
+              tech concept-trans } } ,
+          inst {
+            repr raw ,
+            mol aa ,
+            length 43 ,
+            seq-data
+              ncbieaa "-GGSCVRGSLVGASADGVVTKLGVHGVLVLLHVVIVNDAPSVA" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 13 ,
+                    data
+                      prot {
+                        name {
+                          "hypothetical protein" } } ,
+                    location
+                      int {
+                        from 0 ,
+                        to 42 ,
+                        id
+                          local
+                            str "O_SEA_Mya_98_TAI_21_2016_2" } } } } } } ,
+        seq {
+          id {
+            local
+              str "O_SEA_Mya_98_TAI_21_2016_3" } ,
+          descr {
+            title "hypothetical protein JCLJBHBG_00003 [Capripoxiviruses
+ species]" ,
+            molinfo {
+              biomol peptide ,
+              tech concept-trans } } ,
+          inst {
+            repr raw ,
+            mol aa ,
+            length 95 ,
+            seq-data
+              ncbieaa "-APSERISGDPVEQVGFEEPFRLDNSGLKTRGVWPAHKILSCCVPVCYTDARLGR
+RGGVSVSGGEDAVLEKSGLLGFLIGEKGAEKTAEGRAGQL" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 14 ,
+                    data
+                      prot {
+                        name {
+                          "hypothetical protein" } } ,
+                    location
+                      int {
+                        from 0 ,
+                        to 94 ,
+                        id
+                          local
+                            str "O_SEA_Mya_98_TAI_21_2016_3" } } } } } } ,
+        seq {
+          id {
+            local
+              str "O_SEA_Mya_98_TAI_21_2016_4" } ,
+          descr {
+            title "hypothetical protein JCLJBHBG_00004 [Capripoxiviruses
+ species]" ,
+            molinfo {
+              biomol peptide ,
+              tech concept-trans } } ,
+          inst {
+            repr raw ,
+            mol aa ,
+            length 182 ,
+            seq-data
+              ncbieaa "-LCCQRQIKLYEYPVRIRPCGHVWHATFKVQKRRTSLGHIQEVGEPPRQHVAGGV
+EHFAINGVSRLWVSCHQAAVTIATGHRENPLFGRELTRDVHVGGRDVGIHLDLRGALGIDSQWGYDHDHKGPRLVYLV
+LIVAVDANKGHLDVGCHVRPGVDELVGEECELEQLSLPDGAKLRYHGHK" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 15 ,
+                    data
+                      prot {
+                        name {
+                          "hypothetical protein" } } ,
+                    location
+                      int {
+                        from 0 ,
+                        to 181 ,
+                        id
+                          local
+                            str "O_SEA_Mya_98_TAI_21_2016_4" } } } } } } ,
+        seq {
+          id {
+            local
+              str "O_SEA_Mya_98_TAI_21_2016_5" } ,
+          descr {
+            title "hypothetical protein JCLJBHBG_00005 [Capripoxiviruses
+ species]" ,
+            molinfo {
+              biomol peptide ,
+              tech concept-trans } } ,
+          inst {
+            repr raw ,
+            mol aa ,
+            length 96 ,
+            seq-data
+              ncbieaa "-VASLNLCLTTVVLNGGSHGISRLACRRGLLTSVHRQAQLKVFAGTGQHNKSVTI
+SFPVCYLKQTDPPLYICGLSDIRRGVRVISRRKVGDGKSEL" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 16 ,
+                    data
+                      prot {
+                        name {
+                          "hypothetical protein" } } ,
+                    location
+                      int {
+                        from 0 ,
+                        to 95 ,
+                        id
+                          local
+                            str "O_SEA_Mya_98_TAI_21_2016_5" } } } } } } ,
+        seq {
+          id {
+            local
+              str "O_SEA_Mya_98_TAI_21_2016_6" } ,
+          descr {
+            title "hypothetical protein JCLJBHBG_00006 [Capripoxiviruses
+ species]" ,
+            molinfo {
+              biomol peptide ,
+              tech concept-trans } } ,
+          inst {
+            repr raw ,
+            mol aa ,
+            length 268 ,
+            seq-data
+              ncbieaa "MPGTKSVMVTNFSSEAIHALIQSRIARISLTSHSPFLRMAKMSLMSRALSCFSAL
+SRSSGVDRKKLEAALTNPASRIGAPKLKTGAGTWKRLERESEIFFTTNVLSRISRPVSASMMATRTGSLDRAATAAMH
+DKRLRSLMSLYQGLASSRPVLMAFTPVANSSNADTNRLKSGPCFVDMSSCIWLMVSTSLVKFDLTSEKKKGPGLDSTS
+PANLSRSKFKDCFTGATIFCLCLASLGWTAKRGRGQYVSALFIRYSSSVTRVALMAP" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 17 ,
+                    data
+                      prot {
+                        name {
+                          "hypothetical protein" } } ,
+                    location
+                      int {
+                        from 0 ,
+                        to 267 ,
+                        id
+                          local
+                            str "O_SEA_Mya_98_TAI_21_2016_6" } } } } } } ,
+        seq {
+          id {
+            local
+              str "O_SEA_Mya_98_TAI_21_2016_7" } ,
+          descr {
+            title "hypothetical protein JCLJBHBG_00007 [Capripoxiviruses
+ species]" ,
+            molinfo {
+              biomol peptide ,
+              tech concept-trans } } ,
+          inst {
+            repr raw ,
+            mol aa ,
+            length 118 ,
+            seq-data
+              ncbieaa "-ELNPINHLLHKLVHILQRRLGLEHILLHSLHFYGHAVEKGTVVLEHCHWVGVGV
+LKSFDYVQFVVNFVPVLGTHVNVKVEPSVQRVRAHHGSRGETRVEVGGGNDDFAVERLTFVLE" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 18 ,
+                    data
+                      prot {
+                        name {
+                          "hypothetical protein" } } ,
+                    location
+                      int {
+                        from 0 ,
+                        to 117 ,
+                        id
+                          local
+                            str "O_SEA_Mya_98_TAI_21_2016_7" } } } } } } ,
+        seq {
+          id {
+            local
+              str "O_SEA_Mya_98_TAI_21_2016_8" } ,
+          descr {
+            title "hypothetical protein JCLJBHBG_00008 [Capripoxiviruses
+ species]" ,
+            molinfo {
+              biomol peptide ,
+              tech concept-trans } } ,
+          inst {
+            repr raw ,
+            mol aa ,
+            length 359 ,
+            seq-data
+              ncbieaa "-SANDECVGSILSKDGSPAVASLGGGSVGKQARHGVSIHAHYNVFVCKGLTRENQ
+SPDVSVVNHTNDGGAFLHSCCVTKVFRDVSHAVPTVQHHERSVREHVLSFYFNLKLKHSVVTVCHGSTVQHDLVILLS
+EKVTRHEVGSAKHSSSTADGYCLPVEYELNGLGVTHNHLLQVGRGGTTLSDNQVLCFHFQSGRLLHRSLVRSFLHDRG
+FCFHFQWFLPLHRTGVRPLLLWQLGSHFQRSLALEWSGVGSFSLWLFTLGAGGLGVHFIARLVSRESSLSETNSAGTA
+SLQRVLFRLVESLVICGDVCFLNVLIHCVIHHLLSLASLADHDHYVCQKSQTQGNNLKVFLQALKSALNK" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 19 ,
+                    data
+                      prot {
+                        name {
+                          "hypothetical protein" } } ,
+                    location
+                      int {
+                        from 0 ,
+                        to 358 ,
+                        id
+                          local
+                            str "O_SEA_Mya_98_TAI_21_2016_8" } } } } } } ,
+        seq {
+          id {
+            local
+              str "O_SEA_Mya_98_TAI_21_2016_9" } ,
+          descr {
+            title "hypothetical protein JCLJBHBG_00009 [Capripoxiviruses
+ species]" ,
+            molinfo {
+              biomol peptide ,
+              tech concept-trans } } ,
+          inst {
+            repr raw ,
+            mol aa ,
+            length 81 ,
+            seq-data
+              ncbieaa "-FGEDDLIEDNSFIQPRVLVRQGSGAVLRVEHAVCHGRCKLGFAHDVHALFHISG
+VNNQPLVVWFRVDVCLHFLEHGSGYA" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 20 ,
+                    data
+                      prot {
+                        name {
+                          "hypothetical protein" } } ,
+                    location
+                      int {
+                        from 0 ,
+                        to 80 ,
+                        id
+                          local
+                            str "O_SEA_Mya_98_TAI_21_2016_9" } } } } } } ,
+        seq {
+          id {
+            local
+              str "O_SEA_Mya_98_TAI_21_2016_10" } ,
+          descr {
+            title "hypothetical protein JCLJBHBG_00010 [Capripoxiviruses
+ species]" ,
+            molinfo {
+              biomol peptide ,
+              tech concept-trans } } ,
+          inst {
+            repr raw ,
+            mol aa ,
+            length 137 ,
+            seq-data
+              ncbieaa "-HLSTKSANHHPSVKNVFNRQDIDDARLAGTYFLHRTNLVLQEGLTGKLVFSFLH
+ELQGSLDFGSDSAVLEVNQRATAFPLECPGETRRGVWFHGVESVNALDGLVDAQWGICCTQHTVKARRVVGSTAAEQR
+FVFR" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 21 ,
+                    data
+                      prot {
+                        name {
+                          "hypothetical protein" } } ,
+                    location
+                      int {
+                        from 0 ,
+                        to 136 ,
+                        id
+                          local
+                            str "O_SEA_Mya_98_TAI_21_2016_10" } } } } } } ,
+        seq {
+          id {
+            local
+              str "O_SEA_Mya_98_TAI_21_2016_11" } ,
+          descr {
+            title "hypothetical protein JCLJBHBG_00011 [Capripoxiviruses
+ species]" ,
+            molinfo {
+              biomol peptide ,
+              tech concept-trans } } ,
+          inst {
+            repr raw ,
+            mol aa ,
+            length 220 ,
+            seq-data
+              ncbieaa "-DGESCHGDQLLLYGPTACKGEDSLEGLRGHHRFVKPSSIIHVEVSFEESDIGNG
+VTKNKTFVAFVSWSDGLAKRFKVGLKSLKVQVVITSNHDVVSVGDHGVGVQLNSLIVPTQRIEHVDVVQNCVDDASCG
+TARWHSAFNCNAFVLIGVFRVHEGLQNPLSIRVETKVCAKHLLKHDVHCVTTVVSIKGRIVHIPHVSVLGEVCAKSLP
+INIRIATDR" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 22 ,
+                    data
+                      prot {
+                        name {
+                          "hypothetical protein" } } ,
+                    location
+                      int {
+                        from 0 ,
+                        to 219 ,
+                        id
+                          local
+                            str "O_SEA_Mya_98_TAI_21_2016_11" } } } } } } } ,
+      annot {
+        {
+          data
+            ftable {
+              {
+                id
+                  local
+                    id 1 ,
+                data
+                  cdregion {
+                    frame one ,
+                    code {
+                      id 1 } } ,
+                product
+                  whole
+                    local
+                      str "O_SEA_Mya_98_TAI_21_2016_1" ,
+                location
+                  int {
+                    from 168 ,
+                    to 614 ,
+                    strand minus ,
+                    id
+                      local
+                        str "O_SEA_Mya_98_TAI_21_2016" } ,
+                qual {
+                  {
+                    qual "inference" ,
+                    val "ab initio prediction:Prodigal:002006" } } ,
+                xref {
+                  {
+                    data
+                      gene {
+                        locus-tag "JCLJBHBG_00001" } } } } ,
+              {
+                id
+                  local
+                    id 2 ,
+                data
+                  cdregion {
+                    frame one ,
+                    code {
+                      id 1 } } ,
+                product
+                  whole
+                    local
+                      str "O_SEA_Mya_98_TAI_21_2016_2" ,
+                location
+                  int {
+                    from 645 ,
+                    to 776 ,
+                    strand minus ,
+                    id
+                      local
+                        str "O_SEA_Mya_98_TAI_21_2016" } ,
+                qual {
+                  {
+                    qual "inference" ,
+                    val "ab initio prediction:Prodigal:002006" } } ,
+                xref {
+                  {
+                    data
+                      gene {
+                        locus-tag "JCLJBHBG_00002" } } } } ,
+              {
+                id
+                  local
+                    id 3 ,
+                data
+                  cdregion {
+                    frame one ,
+                    code {
+                      id 1 } } ,
+                product
+                  whole
+                    local
+                      str "O_SEA_Mya_98_TAI_21_2016_3" ,
+                location
+                  int {
+                    from 807 ,
+                    to 1094 ,
+                    strand minus ,
+                    id
+                      local
+                        str "O_SEA_Mya_98_TAI_21_2016" } ,
+                qual {
+                  {
+                    qual "inference" ,
+                    val "ab initio prediction:Prodigal:002006" } } ,
+                xref {
+                  {
+                    data
+                      gene {
+                        locus-tag "JCLJBHBG_00003" } } } } ,
+              {
+                id
+                  local
+                    id 4 ,
+                data
+                  cdregion {
+                    frame one ,
+                    code {
+                      id 1 } } ,
+                product
+                  whole
+                    local
+                      str "O_SEA_Mya_98_TAI_21_2016_4" ,
+                location
+                  int {
+                    from 1218 ,
+                    to 1766 ,
+                    strand minus ,
+                    id
+                      local
+                        str "O_SEA_Mya_98_TAI_21_2016" } ,
+                qual {
+                  {
+                    qual "inference" ,
+                    val "ab initio prediction:Prodigal:002006" } } ,
+                xref {
+                  {
+                    data
+                      gene {
+                        locus-tag "JCLJBHBG_00004" } } } } ,
+              {
+                id
+                  local
+                    id 5 ,
+                data
+                  cdregion {
+                    frame one ,
+                    code {
+                      id 1 } } ,
+                product
+                  whole
+                    local
+                      str "O_SEA_Mya_98_TAI_21_2016_5" ,
+                location
+                  int {
+                    from 1968 ,
+                    to 2258 ,
+                    strand minus ,
+                    id
+                      local
+                        str "O_SEA_Mya_98_TAI_21_2016" } ,
+                qual {
+                  {
+                    qual "inference" ,
+                    val "ab initio prediction:Prodigal:002006" } } ,
+                xref {
+                  {
+                    data
+                      gene {
+                        locus-tag "JCLJBHBG_00005" } } } } ,
+              {
+                id
+                  local
+                    id 6 ,
+                data
+                  cdregion {
+                    frame one ,
+                    code {
+                      id 1 } } ,
+                product
+                  whole
+                    local
+                      str "O_SEA_Mya_98_TAI_21_2016_6" ,
+                location
+                  int {
+                    from 2663 ,
+                    to 3469 ,
+                    strand minus ,
+                    id
+                      local
+                        str "O_SEA_Mya_98_TAI_21_2016" } ,
+                qual {
+                  {
+                    qual "inference" ,
+                    val "ab initio prediction:Prodigal:002006" } } ,
+                xref {
+                  {
+                    data
+                      gene {
+                        locus-tag "JCLJBHBG_00006" } } } } ,
+              {
+                id
+                  local
+                    id 7 ,
+                data
+                  cdregion {
+                    frame one ,
+                    code {
+                      id 1 } } ,
+                product
+                  whole
+                    local
+                      str "O_SEA_Mya_98_TAI_21_2016_7" ,
+                location
+                  int {
+                    from 3885 ,
+                    to 4241 ,
+                    strand minus ,
+                    id
+                      local
+                        str "O_SEA_Mya_98_TAI_21_2016" } ,
+                qual {
+                  {
+                    qual "inference" ,
+                    val "ab initio prediction:Prodigal:002006" } } ,
+                xref {
+                  {
+                    data
+                      gene {
+                        locus-tag "JCLJBHBG_00007" } } } } ,
+              {
+                id
+                  local
+                    id 8 ,
+                data
+                  cdregion {
+                    frame one ,
+                    code {
+                      id 1 } } ,
+                product
+                  whole
+                    local
+                      str "O_SEA_Mya_98_TAI_21_2016_8" ,
+                location
+                  int {
+                    from 4410 ,
+                    to 5489 ,
+                    strand minus ,
+                    id
+                      local
+                        str "O_SEA_Mya_98_TAI_21_2016" } ,
+                qual {
+                  {
+                    qual "inference" ,
+                    val "ab initio prediction:Prodigal:002006" } } ,
+                xref {
+                  {
+                    data
+                      gene {
+                        locus-tag "JCLJBHBG_00008" } } } } ,
+              {
+                id
+                  local
+                    id 9 ,
+                data
+                  cdregion {
+                    frame one ,
+                    code {
+                      id 1 } } ,
+                product
+                  whole
+                    local
+                      str "O_SEA_Mya_98_TAI_21_2016_9" ,
+                location
+                  int {
+                    from 5520 ,
+                    to 5765 ,
+                    strand minus ,
+                    id
+                      local
+                        str "O_SEA_Mya_98_TAI_21_2016" } ,
+                qual {
+                  {
+                    qual "inference" ,
+                    val "ab initio prediction:Prodigal:002006" } } ,
+                xref {
+                  {
+                    data
+                      gene {
+                        locus-tag "JCLJBHBG_00009" } } } } ,
+              {
+                id
+                  local
+                    id 10 ,
+                data
+                  cdregion {
+                    frame one ,
+                    code {
+                      id 1 } } ,
+                product
+                  whole
+                    local
+                      str "O_SEA_Mya_98_TAI_21_2016_10" ,
+                location
+                  int {
+                    from 5784 ,
+                    to 6197 ,
+                    strand minus ,
+                    id
+                      local
+                        str "O_SEA_Mya_98_TAI_21_2016" } ,
+                qual {
+                  {
+                    qual "inference" ,
+                    val "ab initio prediction:Prodigal:002006" } } ,
+                xref {
+                  {
+                    data
+                      gene {
+                        locus-tag "JCLJBHBG_00010" } } } } ,
+              {
+                id
+                  local
+                    id 11 ,
+                data
+                  cdregion {
+                    frame one ,
+                    code {
+                      id 1 } } ,
+                product
+                  whole
+                    local
+                      str "O_SEA_Mya_98_TAI_21_2016_11" ,
+                location
+                  int {
+                    from 6222 ,
+                    to 6884 ,
+                    strand minus ,
+                    id
+                      local
+                        str "O_SEA_Mya_98_TAI_21_2016" } ,
+                qual {
+                  {
+                    qual "inference" ,
+                    val "ab initio prediction:Prodigal:002006" } } ,
+                xref {
+                  {
+                    data
+                      gene {
+                        locus-tag "JCLJBHBG_00011" } } } } } } } } } }

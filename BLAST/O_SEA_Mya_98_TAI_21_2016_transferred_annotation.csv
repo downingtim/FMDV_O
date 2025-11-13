@@ -1,0 +1,15 @@
+"seqid","source","type","start","end","score","strand","phase","gene","product","reference_start","reference_end","blast_pident","gene_coverage"
+"O_SEA_Mya_98_TAI_21_2016","transferred_from_AY593768","CDS",1,584,".","+","0","Lpro","Leader protease",1049,1632,77.52,100
+"O_SEA_Mya_98_TAI_21_2016","transferred_from_AY593768","CDS",585,809,".","+","0","VP4","Capsid protein VP4 (1A)",1633,1857,77.52,100
+"O_SEA_Mya_98_TAI_21_2016","transferred_from_AY593768","CDS",810,1458,".","+","0","VP2","Capsid protein VP2 (1B)",1858,2506,77.52,100
+"O_SEA_Mya_98_TAI_21_2016","transferred_from_AY593768","CDS",1459,2174,".","+","0","VP3","Capsid protein VP3 (1C)",2507,3222,77.52,100
+"O_SEA_Mya_98_TAI_21_2016","transferred_from_AY593768","CDS",2175,2572,".","+","0","VP1","Capsid protein VP1 (1D)",3223,3858,77.52,62.6
+"O_SEA_Mya_98_TAI_21_2016","transferred_from_AY593768","CDS",2808,2975,".","+","0","2A","Non-structural protein 2A",3859,4026,90.989,100
+"O_SEA_Mya_98_TAI_21_2016","transferred_from_AY593768","CDS",2976,3320,".","+","0","2B","Non-structural protein 2B",4027,4371,90.989,100
+"O_SEA_Mya_98_TAI_21_2016","transferred_from_AY593768","CDS",3321,4364,".","+","0","2C","Non-structural protein 2C",4372,5415,90.989,100
+"O_SEA_Mya_98_TAI_21_2016","transferred_from_AY593768","CDS",4365,4517,".","+","0","3A","Non-structural protein 3A",5416,5568,90.989,100
+"O_SEA_Mya_98_TAI_21_2016","transferred_from_AY593768","CDS",4518,4586,".","+","0","3B1","Viral protein genome-linked 3B1 (VPg)",5569,5637,90.989,100
+"O_SEA_Mya_98_TAI_21_2016","transferred_from_AY593768","CDS",4587,4655,".","+","0","3B2","Viral protein genome-linked 3B2 (VPg)",5638,5706,90.989,100
+"O_SEA_Mya_98_TAI_21_2016","transferred_from_AY593768","CDS",4656,4724,".","+","0","3B3","Viral protein genome-linked 3B3 (VPg)",5707,5775,90.989,100
+"O_SEA_Mya_98_TAI_21_2016","transferred_from_AY593768","CDS",4725,5333,".","+","0","3C","Non-structural protease 3C",5776,6384,90.989,100
+"O_SEA_Mya_98_TAI_21_2016","transferred_from_AY593768","CDS",5334,6996,".","+","0","3D","RNA-dependent RNA polymerase 3D",6385,8050,90.989,99.8

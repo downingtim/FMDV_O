@@ -1,0 +1,4 @@
+organism: Capripoxiviruses species strain 
+contigs: 1
+bases: 6996
+CDS: 11

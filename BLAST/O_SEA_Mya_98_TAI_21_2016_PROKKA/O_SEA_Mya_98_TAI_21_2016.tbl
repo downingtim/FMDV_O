@@ -1,0 +1,45 @@
+>Feature O_SEA_Mya_98_TAI_21_2016
+615	169	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	JCLJBHBG_00001
+			product	hypothetical protein
+777	646	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	JCLJBHBG_00002
+			product	hypothetical protein
+1095	808	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	JCLJBHBG_00003
+			product	hypothetical protein
+1767	1219	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	JCLJBHBG_00004
+			product	hypothetical protein
+2259	1969	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	JCLJBHBG_00005
+			product	hypothetical protein
+3470	2664	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	JCLJBHBG_00006
+			product	hypothetical protein
+4242	3886	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	JCLJBHBG_00007
+			product	hypothetical protein
+5490	4411	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	JCLJBHBG_00008
+			product	hypothetical protein
+5766	5521	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	JCLJBHBG_00009
+			product	hypothetical protein
+6198	5785	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	JCLJBHBG_00010
+			product	hypothetical protein
+6885	6223	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	JCLJBHBG_00011
+			product	hypothetical protein
